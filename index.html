@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Свадебное приглашение Аружан и Азата">
+  <title>Аружан & Азат | Свадебное приглашение</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Настройки приглашения: имена, дата, место и WhatsApp также продублированы в script.js. -->
+  <!-- Фото можно заменить в style.css или положить локальные изображения в папку /images. Музыка подключена ниже через audio. -->
+  <div class="paper-grain" aria-hidden="true"></div>
+  <div class="light-dust" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="soft-petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+  <button class="music-button" type="button" data-music-button aria-label="Включить музыку">Музыка выкл</button>
+  <audio src="Lana Del Rey - Young And Beautiful (OST Великий Гэтсби).mp3" preload="auto" loop data-audio></audio>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero-image" data-parallax="0.18"></div>
+      <div class="hero-monogram" aria-hidden="true">А · А</div>
+      <div class="hero-card reveal">
+        <svg class="arc" viewBox="0 0 320 130" aria-hidden="true">
+          <path id="heroArc" d="M 42 98 A 126 126 0 0 1 278 98" fill="none"></path>
+          <text><textPath href="#heroArc" startOffset="50%" text-anchor="middle">ТОРЖЕСТВЕННЫЙ ДЕНЬ АРУЖАН И АЗАТА</textPath></text>
+        </svg>
+        <p class="kicker">Свадебное приглашение</p>
+        <h1>Аружан <span>&</span> Азат</h1>
+        <div class="hairline"></div>
+        <p class="date-line">15 июня 2026</p>
+        <p class="time-line">17:00 · Вилла Бьянка Холл · Астана</p>
+      </div>
+      <a class="scroll-cue" href="#invitation" aria-label="Перейти к приглашению">Открыть</a>
+    </section>
+
+    <section class="invitation section" id="invitation">
+      <div class="postcard reveal">
+        <div class="wax-seal" aria-hidden="true">АА</div>
+        <p class="script">С любовью</p>
+        <h2>Дорогие родные и близкие</h2>
+        <p>С любовью приглашаем вас разделить с нами один из самых важных дней нашей жизни. В этот вечер среди света, музыки и теплых слов начнется наша семейная история.</p>
+        <p>Нам будет особенно ценно видеть вас рядом и сохранить этот день в памяти вместе.</p>
+      </div>
+    </section>
+
+    <section class="gallery section" aria-labelledby="galleryTitle">
+      <div class="section-mark" aria-hidden="true">♡</div>
+      <div class="section-heading reveal">
+        <p class="kicker muted">Наши моменты</p>
+        <h2 id="galleryTitle">История любви</h2>
+      </div>
+      <div class="editorial-grid reveal">
+        <figure class="editorial-photo photo-main"><figcaption>Нежное утро</figcaption></figure>
+        <figure class="editorial-photo photo-small-a"><figcaption>Светлые детали</figcaption></figure>
+        <figure class="editorial-photo photo-small-b"><figcaption>Теплый свет</figcaption></figure>
+        <figure class="editorial-photo photo-vertical"><figcaption>Вечер торжества</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="details section" aria-labelledby="detailsTitle">
+      <div class="section-mark" aria-hidden="true">15</div>
+      <div class="section-heading reveal">
+        <p class="script">Торжество</p>
+        <h2 id="detailsTitle">Детали торжества</h2>
+      </div>
+      <div class="details-list reveal">
+        <div class="detail-row"><span>Дата</span><strong>15 июня 2026</strong></div>
+        <div class="detail-row"><span>Время</span><strong>17:00</strong></div>
+        <div class="detail-row"><span>Место</span><strong>Вилла Бьянка Холл, Астана</strong></div>
+        <div class="detail-row"><span>Дресс-код</span><strong>Молочный, шампань, шалфейный, пудровый</strong></div>
+      </div>
+      <a class="map-link reveal" href="https://2gis.kz/astana" target="_blank" rel="noopener">Открыть карту <span>→</span></a>
+    </section>
+
+    <section class="countdown-section section" aria-labelledby="countdownTitle">
+      <div class="section-mark" aria-hidden="true">♡</div>
+      <div class="section-heading reveal">
+        <p class="kicker muted">До торжества осталось</p>
+        <h2 id="countdownTitle">До торжества осталось</h2>
+      </div>
+      <div class="date-accent reveal" aria-label="Дата свадьбы: 15 июня 2026">
+        <span>♡</span>
+        <strong>15 июня 2026</strong>
+        <span>♡</span>
+      </div>
+      <div class="countdown reveal" data-countdown>
+        <div><strong data-days>00</strong><span>дней</span></div>
+        <div><strong data-hours>00</strong><span>часов</span></div>
+        <div><strong data-minutes>00</strong><span>минут</span></div>
+        <div><strong data-seconds>00</strong><span>секунд</span></div>
+      </div>
+    </section>
+
+    <section class="rsvp section" id="rsvp" aria-labelledby="rsvpTitle">
+      <div class="rsvp-shell reveal">
+        <div>
+          <p class="script">Будем ждать ответа</p>
+          <h2 id="rsvpTitle"><span>Подтверждение</span><span>участия</span></h2>
+          <p>Пожалуйста, сообщите, сможете ли вы быть с нами в этот особенный вечер.</p>
+        </div>
+        <form class="rsvp-form" data-rsvp-form>
+          <label>Имя гостя<input type="text" name="guestName" placeholder="Ваше имя" required></label>
+          <label>Ответ<select name="answer" required><option value="Да, обязательно приду">Да, обязательно приду</option><option value="К сожалению, не смогу">К сожалению, не смогу</option></select></label>
+          <label>Количество гостей<select name="guestCount" required><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+          <label>Комментарий<textarea name="comment" rows="4" placeholder="Ваше пожелание"></textarea></label>
+          <button type="submit">Подтвердить участие</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="finale section">
+      <div class="finale-inner reveal">
+        <svg class="arc final-arc" viewBox="0 0 320 120" aria-hidden="true">
+          <path id="finalArc" d="M 48 92 A 118 118 0 0 1 272 92" fill="none"></path>
+          <text><textPath href="#finalArc" startOffset="50%" text-anchor="middle">С ЛЮБОВЬЮ И БЛАГОДАРНОСТЬЮ</textPath></text>
+        </svg>
+        <h2>Аружан & Азат</h2>
+        <p>Будем счастливы видеть вас</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
